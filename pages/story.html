@@ -1,0 +1,104 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Read Story | The Story Room</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/story.css">
+</head>
+
+<body>
+
+    <main class="story-reader">
+
+        <section class="story-scene" id="story-scene">
+
+            <div class="reader-top">
+
+                <a href="explore.html" class="exit-btn">
+                    ✕ Exit Story
+                </a>
+
+                <div class="scene-counter" id="scene-counter">
+                    Scene 1 / 3
+                </div>
+
+            </div>
+
+            <div class="story-text">
+
+                <div class="narration-box">
+                    <p id="narration">
+                        Story narration will appear here.
+                    </p>
+                </div>
+
+                <div class="dialogue-box" id="dialogue-box">
+                    <p id="dialogue"></p>
+                </div>
+
+             
+                <div class="choice-container" id="choice-container" hidden>
+                    <p class="choice-heading">WHAT WILL YOU DO?</p>
+                    <div class="choice-buttons" id="choice-buttons"></div>
+                </div>
+
+            </div>
+
+            <div class="reader-controls">
+
+                <div class="progress-container">
+                    <div class="progress-bar" id="progress-bar"></div>
+                </div>
+
+                <p class="keyboard-hint" id="keyboard-hint">
+                    Use ← and → arrow keys to navigate
+                </p>
+
+            </div>
+
+        </section>
+
+
+        
+        <section class="ending-screen" id="ending-screen" hidden>
+
+            <div class="ending-content">
+
+                <p class="ending-label">YOUR JOURNEY ENDS HERE</p>
+
+                <h1 id="ending-title">
+                    THE END<span>.</span>
+                </h1>
+
+                <div class="ending-line"></div>
+
+                <p class="ending-message" id="ending-message">
+                    Every ending is the beginning of another story.
+                </p>
+
+                <a href="explore.html" class="another-story-btn">
+                    READ ANOTHER STORY
+                    <span>→</span>
+                </a>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <audio id="background-music" loop></audio>
+
+
+    <script src="../js/stories.js"></script>
+    <script src="../js/story.js"></script>
+
+</body>
+</html>
