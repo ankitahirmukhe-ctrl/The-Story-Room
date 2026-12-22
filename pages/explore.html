@@ -1,0 +1,147 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Explore Stories | The Story Room</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/explore.css">
+</head>
+
+<body>
+
+    <div class="explore-wrapper">
+
+        <!-- LEFT SIDEBAR -->
+        <aside class="explore-sidebar">
+
+            <a href="../index.html" class="logo">
+                THE STORY ROOM
+            </a>
+
+            <nav class="sidebar-nav">
+                <a href="../index.html">Home</a>
+                <a href="explore.html" class="active">Browse Stories</a>
+            </nav>
+
+            <div class="sidebar-genres">
+
+                <h3>EXPLORE BY GENRE</h3>
+
+                <button class="genre-btn active" data-genre="all">All Stories</button>
+                <button class="genre-btn" data-genre="thriller">Thriller</button>
+                <button class="genre-btn" data-genre="horror">Horror</button>
+                <button class="genre-btn" data-genre="mystery">Mystery</button>
+                <button class="genre-btn" data-genre="comedy">Comedy</button>
+                <button class="genre-btn" data-genre="fantasy">Fantasy</button>
+                <button class="genre-btn" data-genre="romance">Romance</button>
+                <button class="genre-btn" data-genre="adventure">Adventure</button>
+
+            </div>
+
+            <div class="sidebar-bottom">
+                <a href="../index.html">Back to Home</a>
+            </div>
+
+        </aside>
+
+
+        <!-- MAIN CONTENT -->
+        <main class="explore-main">
+
+            <!-- FEATURED STORY -->
+            <section class="featured-story" id="featured-story">
+
+                <div class="featured-overlay">
+
+                    <span class="featured-label">
+                        FEATURED STORY
+                    </span>
+
+                    <h1 id="featured-title">
+                        Discover Your Next Story
+                    </h1>
+
+                    <p id="featured-description">
+                        Step into a world of mystery, imagination
+                        and unforgettable adventures.
+                    </p>
+
+                    <div class="featured-info">
+                        <span id="featured-genre">
+                            EXPLORE STORIES
+                        </span>
+                    </div>
+
+                    <button class="read-story-btn" id="read-story-btn">
+                        READ STORY
+                    </button>
+
+                </div>
+
+            </section>
+
+
+            <!-- STORY COLLECTION -->
+            <section class="story-collection">
+
+                <div class="collection-heading">
+
+                    <div>
+                        <span class="section-label">
+                            YOUR NEXT ADVENTURE
+                        </span>
+
+                        <h2 id="collection-title">
+                            All Stories
+                        </h2>
+                    </div>
+
+                    <!-- SEARCH BAR -->
+                    <div class="story-search">
+
+                        <input
+                            type="text"
+                            id="story-search"
+                            placeholder="Search stories..."
+                            aria-label="Search stories"
+                        >
+
+                        <button type="button" aria-label="Search">
+                            <span>⌕</span>
+                        </button>
+
+                    </div>
+
+                </div>
+
+                <div class="stories-container" id="stories-container">
+
+                    
+
+                </div>
+
+            </section>
+
+        </main>
+
+    </div>
+
+
+    
+    <footer class="footer">
+        <p>Made with love by Ankita Hirmukhe</p>
+        <p>© 2026 The Story Room. All rights reserved. For educational purpose only.</p>
+    </footer>
+
+
+  
+    <script src="../js/stories.js"></script>
+    <script src="../js/explore.js"></script>
+
+</body>
+</html>
